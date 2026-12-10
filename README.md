@@ -1,5 +1,10 @@
 # Resolution of Problem 5.1 from "Open problems from NCS 2018" (FORM-20728)
 
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
+[![unsolved-science PR #4862](https://img.shields.io/badge/unsolved--science-PR%20%234862-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4862)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## Source Reference
 
 - **Paper:** Jonathan Leech & João Pita Costa (eds.), *Open problems from NCS 2018*, The Art of Discrete and Applied Mathematics (ADAM), Vol. 2, No. 2 (2019), #P2.09, Section 5.1, p. 5.
