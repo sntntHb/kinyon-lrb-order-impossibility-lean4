@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
 [![unsolved-science PR #4862](https://img.shields.io/badge/unsolved--science-PR%20%234862-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4862)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Verify Lean 4](https://github.com/sntntHb/kinyon-lrb-order-impossibility-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/kinyon-lrb-order-impossibility-lean4/actions/workflows/verify.yml)
 
 ## Source Reference
 

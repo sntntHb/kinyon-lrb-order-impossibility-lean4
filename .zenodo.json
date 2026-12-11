@@ -1,0 +1,16 @@
+{
+  "title": "Resolution of Problem 5.1 from \"Open problems from NCS 2018\" (FORM-20728)",
+  "description": "- Paper: Jonathan Leech & João Pita Costa (eds.), Open problems from NCS 2018, The Art of Discrete and Applied Mathematics (ADAM), Vol. 2, No. 2 (2019), #P2.09, Section 5.1, p. 5. - DOI: 10.26493/2590-9770.1332.594 - Problem Author: Michael Kinyon - Status: SOLVED (Negative / Impossibility Theorem + Exact Sharp Boundary)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
